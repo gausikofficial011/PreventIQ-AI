@@ -1,0 +1,270 @@
+{
+  "dataset": "GeMri98/hvac-fdd-bench (EnergyPlus 24.2 DOE 5-Zone VAV Office)",
+  "license": "CC-BY-4.0",
+  "split_strategy": "official_time_separated_months_holdout",
+  "train_rows": 1072,
+  "test_rows": 672,
+  "target_column": "fault",
+  "feature_count": 25,
+  "features": [
+    "gain_0",
+    "dT_0",
+    "gain_1",
+    "dT_1",
+    "gain_2",
+    "dT_2",
+    "gain_3",
+    "dT_3",
+    "gain_4",
+    "dT_4",
+    "plant_res",
+    "fan_res",
+    "chiller_res",
+    "sat_err",
+    "sat_err_max",
+    "oa_res",
+    "oa_res_hot",
+    "gain_mean",
+    "gain_std",
+    "gain_max_abs",
+    "dT_mean",
+    "dT_std",
+    "dT_max_abs",
+    "dT_range",
+    "oa_diff"
+  ],
+  "class_names": [
+    "chw_sensor_offset",
+    "coil_fouling",
+    "filter_fouling",
+    "none",
+    "oa_sensor_offset",
+    "thermostat_offset"
+  ],
+  "models": {
+    "random_forest": {
+      "artifact_path": "C:\\PREVENTIQ AI\\backend\\data\\models\\hvac_fdd_bench_random_forest.joblib",
+      "accuracy": 0.8869,
+      "precision_macro": 0.906,
+      "recall_macro": 0.8941,
+      "f1_macro": 0.8951,
+      "roc_auc_macro": 0.9851,
+      "false_alarm_rate_on_healthy": 0.1562,
+      "calibration_error_ece": 0.1269,
+      "confusion_matrix": [
+        [
+          89,
+          3,
+          0,
+          2,
+          2,
+          0
+        ],
+        [
+          0,
+          87,
+          0,
+          7,
+          2,
+          0
+        ],
+        [
+          0,
+          3,
+          93,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          26,
+          0,
+          162,
+          4,
+          0
+        ],
+        [
+          0,
+          12,
+          0,
+          11,
+          73,
+          0
+        ],
+        [
+          0,
+          3,
+          0,
+          1,
+          0,
+          92
+        ]
+      ],
+      "classification_report": {
+        "chw_sensor_offset": {
+          "precision": 1.0,
+          "recall": 0.9270833333333334,
+          "f1-score": 0.9621621621621622,
+          "support": 96.0
+        },
+        "coil_fouling": {
+          "precision": 0.6492537313432836,
+          "recall": 0.90625,
+          "f1-score": 0.7565217391304347,
+          "support": 96.0
+        },
+        "filter_fouling": {
+          "precision": 1.0,
+          "recall": 0.96875,
+          "f1-score": 0.9841269841269841,
+          "support": 96.0
+        },
+        "none": {
+          "precision": 0.8852459016393442,
+          "recall": 0.84375,
+          "f1-score": 0.864,
+          "support": 192.0
+        },
+        "oa_sensor_offset": {
+          "precision": 0.9012345679012346,
+          "recall": 0.7604166666666666,
+          "f1-score": 0.8248587570621468,
+          "support": 96.0
+        },
+        "thermostat_offset": {
+          "precision": 1.0,
+          "recall": 0.9583333333333334,
+          "f1-score": 0.9787234042553191,
+          "support": 96.0
+        },
+        "accuracy": 0.8869047619047619,
+        "macro avg": {
+          "precision": 0.9059557001473104,
+          "recall": 0.8940972222222222,
+          "f1-score": 0.8950655077895079,
+          "support": 672.0
+        },
+        "weighted avg": {
+          "precision": 0.9029971575033151,
+          "recall": 0.8869047619047619,
+          "f1-score": 0.8906275781052925,
+          "support": 672.0
+        }
+      }
+    },
+    "xgboost": {
+      "artifact_path": "C:\\PREVENTIQ AI\\backend\\data\\models\\hvac_fdd_bench_xgboost.joblib",
+      "accuracy": 0.8795,
+      "precision_macro": 0.8913,
+      "recall_macro": 0.8776,
+      "f1_macro": 0.8809,
+      "roc_auc_macro": 0.9875,
+      "false_alarm_rate_on_healthy": 0.1094,
+      "calibration_error_ece": 0.0424,
+      "confusion_matrix": [
+        [
+          91,
+          3,
+          0,
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          79,
+          0,
+          12,
+          4,
+          1
+        ],
+        [
+          0,
+          3,
+          93,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          14,
+          0,
+          171,
+          7,
+          0
+        ],
+        [
+          1,
+          19,
+          0,
+          12,
+          64,
+          0
+        ],
+        [
+          1,
+          2,
+          0,
+          0,
+          0,
+          93
+        ]
+      ],
+      "classification_report": {
+        "chw_sensor_offset": {
+          "precision": 0.978494623655914,
+          "recall": 0.9479166666666666,
+          "f1-score": 0.9629629629629629,
+          "support": 96.0
+        },
+        "coil_fouling": {
+          "precision": 0.6583333333333333,
+          "recall": 0.8229166666666666,
+          "f1-score": 0.7314814814814815,
+          "support": 96.0
+        },
+        "filter_fouling": {
+          "precision": 1.0,
+          "recall": 0.96875,
+          "f1-score": 0.9841269841269841,
+          "support": 96.0
+        },
+        "none": {
+          "precision": 0.868020304568528,
+          "recall": 0.890625,
+          "f1-score": 0.8791773778920309,
+          "support": 192.0
+        },
+        "oa_sensor_offset": {
+          "precision": 0.8533333333333334,
+          "recall": 0.6666666666666666,
+          "f1-score": 0.7485380116959064,
+          "support": 96.0
+        },
+        "thermostat_offset": {
+          "precision": 0.9893617021276596,
+          "recall": 0.96875,
+          "f1-score": 0.9789473684210527,
+          "support": 96.0
+        },
+        "accuracy": 0.8794642857142857,
+        "macro avg": {
+          "precision": 0.8912572161697948,
+          "recall": 0.8776041666666666,
+          "f1-score": 0.8808723644300698,
+          "support": 672.0
+        },
+        "weighted avg": {
+          "precision": 0.8879376573696137,
+          "recall": 0.8794642857142857,
+          "f1-score": 0.8806302234960642,
+          "support": 672.0
+        }
+      }
+    }
+  },
+  "official_leaderboard_present": true,
+  "trained_at": "2026-12-19T16:55:07.021471+00:00"
+}

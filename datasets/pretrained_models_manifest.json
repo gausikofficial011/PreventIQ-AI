@@ -1,0 +1,87 @@
+{
+  "downloaded_at": "2026-12-19T17:24:20.869058+00:00",
+  "models": [
+    {
+      "repo_id": "ibm-granite/granite-timeseries-ttm-r2",
+      "local_dir": "c:\\PREVENTIQ AI\\backend\\data\\models\\pretrained\\granite-timeseries-ttm-r2",
+      "file_count": 8,
+      "total_mb": 3.64,
+      "weight_files": [
+        "model.safetensors",
+        "training_args.bin"
+      ],
+      "weights_downloaded": true,
+      "skipped_redundant_duplicates": [],
+      "status": "weights_downloaded"
+    },
+    {
+      "repo_id": "nvidia/Kumo-Anomaly",
+      "local_dir": "c:\\PREVENTIQ AI\\backend\\data\\models\\pretrained\\Kumo-Anomaly",
+      "file_count": 8,
+      "total_mb": 30.3,
+      "weight_files": [
+        "final_model.pth"
+      ],
+      "weights_downloaded": true,
+      "skipped_redundant_duplicates": [],
+      "status": "weights_downloaded"
+    },
+    {
+      "repo_id": "ondrejspilka/anomalyBert",
+      "local_dir": "c:\\PREVENTIQ AI\\backend\\data\\models\\pretrained\\anomalyBert",
+      "file_count": 5,
+      "total_mb": 0.31,
+      "weight_files": [
+        "model.onnx"
+      ],
+      "weights_downloaded": true,
+      "skipped_redundant_duplicates": [],
+      "status": "weights_downloaded"
+    },
+    {
+      "repo_id": "NX-AI/TiRex-2",
+      "local_dir": "c:\\PREVENTIQ AI\\backend\\data\\models\\pretrained\\TiRex-2",
+      "file_count": 8,
+      "total_mb": 314.83,
+      "weight_files": [
+        "model.safetensors"
+      ],
+      "weights_downloaded": true,
+      "skipped_redundant_duplicates": [
+        "*.ckpt",
+        "*.onnx"
+      ],
+      "status": "weights_downloaded"
+    },
+    {
+      "repo_id": "thu-sail-lab/Time-RCD",
+      "local_dir": "c:\\PREVENTIQ AI\\backend\\data\\models\\pretrained\\Time-RCD",
+      "file_count": 32,
+      "total_mb": 990.25,
+      "weight_files": [
+        "model.safetensors",
+        "best_model\\pretrain_checkpoint_best_multi.pth",
+        "best_model\\pretrain_checkpoint_best_uni.pth"
+      ],
+      "weights_downloaded": true,
+      "skipped_redundant_duplicates": [
+        "checkpoints.zip"
+      ],
+      "status": "weights_downloaded"
+    },
+    {
+      "repo_id": "AutonLab/MOMENT-1-large",
+      "local_dir": "c:\\PREVENTIQ AI\\backend\\data\\models\\pretrained\\MOMENT-1-large",
+      "file_count": 4,
+      "total_mb": 1321.33,
+      "weight_files": [
+        "model.safetensors"
+      ],
+      "weights_downloaded": true,
+      "skipped_redundant_duplicates": [
+        "pytorch_model.bin"
+      ],
+      "status": "weights_downloaded"
+    }
+  ]
+}

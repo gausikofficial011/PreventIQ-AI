@@ -1,0 +1,403 @@
+{
+  "dataset": "LBNL Simulated Single-Duct AHU FDD (21 annual CSVs, 30-min active cadence)",
+  "source_url": "https://faultdetection.lbl.gov/dataset/simulated-sd-ahu/",
+  "split_strategy": "seasonal_time_separated_months_3_6_9_12_holdout",
+  "stride_minutes": 30,
+  "train_rows": 126640,
+  "test_rows": 64600,
+  "feature_count": 43,
+  "features": [
+    "CHWC_VLV",
+    "CHWC_VLV_DM",
+    "MA_TEMP",
+    "OA_CFM",
+    "OA_DMPR",
+    "OA_DMPR_DM",
+    "OA_TEMP",
+    "RA_CFM",
+    "RA_DMPR",
+    "RA_DMPR_DM",
+    "RA_TEMP",
+    "RF_CS",
+    "RF_SPD",
+    "RF_SPD_DM",
+    "RF_WAT",
+    "SA_CFM",
+    "SA_SP",
+    "SA_SPSPT",
+    "SA_TEMP",
+    "SA_TEMPSPT",
+    "SF_CS",
+    "SF_SPD",
+    "SF_SPD_DM",
+    "SF_WAT",
+    "SYS_CTL",
+    "ZONE_TEMP_1",
+    "ZONE_TEMP_2",
+    "ZONE_TEMP_3",
+    "ZONE_TEMP_4",
+    "ZONE_TEMP_5",
+    "vlv_err",
+    "vlv_err_abs",
+    "oa_dmpr_err",
+    "oa_dmpr_err_abs",
+    "ra_dmpr_err_abs",
+    "sa_temp_err",
+    "ra_sa_delta_t",
+    "ma_balance_residual",
+    "sa_sp_err",
+    "sf_spd_err",
+    "zone_temp_mean",
+    "zone_temp_std",
+    "ra_zone_residual"
+  ],
+  "class_names": [
+    "cooling_coil_bias",
+    "cooling_coil_valve_leakage",
+    "cooling_coil_valve_stuck",
+    "damper_stuck",
+    "normal",
+    "oa_temp_sensor_bias"
+  ],
+  "class_counts": {
+    "cooling_coil_bias": 37152,
+    "cooling_coil_valve_leakage": 37152,
+    "cooling_coil_valve_stuck": 37152,
+    "oa_temp_sensor_bias": 37152,
+    "damper_stuck": 33344,
+    "normal": 9288
+  },
+  "file_row_counts": {
+    "AHU_annual.csv": 9288,
+    "coi_bias_-2_annual.csv": 9288,
+    "coi_bias_-4_annual.csv": 9288,
+    "coi_bias_2_annual.csv": 9288,
+    "coi_bias_4_annual.csv": 9288,
+    "coi_leakage_010_annual.csv": 9288,
+    "coi_leakage_025_annual.csv": 9288,
+    "coi_leakage_040_annual.csv": 9288,
+    "coi_leakage_050_annual.csv": 9288,
+    "coi_stuck_010_annual.csv": 9288,
+    "coi_stuck_025_annual.csv": 9288,
+    "coi_stuck_050_annual.csv": 9288,
+    "coi_stuck_075_annual.csv": 9288,
+    "damper_stuck_010_annual.csv": 9288,
+    "damper_stuck_025_annual.csv": 9288,
+    "damper_stuck_075_annual.csv": 9288,
+    "damper_stuck_100_annual_short.csv": 5480,
+    "oa_bias_-2_annual.csv": 9288,
+    "oa_bias_-4_annual.csv": 9288,
+    "oa_bias_2_annual.csv": 9288,
+    "oa_bias_4_annual.csv": 9288
+  },
+  "models": {
+    "random_forest": {
+      "artifact_path": "C:\\PREVENTIQ AI\\backend\\data\\models\\lbnl_sdahu_random_forest.joblib",
+      "accuracy": 0.893,
+      "precision_macro": 0.9196,
+      "recall_macro": 0.9046,
+      "f1_macro": 0.9076,
+      "roc_auc_macro": 0.9874,
+      "false_alarm_rate_on_normal": 0.0,
+      "calibration_error_ece": 0.0645,
+      "confusion_matrix": [
+        [
+          12553,
+          44,
+          4,
+          0,
+          0,
+          7
+        ],
+        [
+          12,
+          9212,
+          24,
+          0,
+          0,
+          3360
+        ],
+        [
+          0,
+          810,
+          11798,
+          0,
+          0,
+          0
+        ],
+        [
+          8,
+          1027,
+          1,
+          8919,
+          0,
+          1061
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          3152,
+          0
+        ],
+        [
+          60,
+          488,
+          4,
+          0,
+          0,
+          12056
+        ]
+      ],
+      "top_features": [
+        {
+          "feature": "SA_SPSPT",
+          "importance": 0.1169
+        },
+        {
+          "feature": "SA_SP",
+          "importance": 0.1141
+        },
+        {
+          "feature": "vlv_err_abs",
+          "importance": 0.1135
+        },
+        {
+          "feature": "CHWC_VLV",
+          "importance": 0.0894
+        },
+        {
+          "feature": "CHWC_VLV_DM",
+          "importance": 0.0787
+        },
+        {
+          "feature": "oa_dmpr_err_abs",
+          "importance": 0.0738
+        },
+        {
+          "feature": "vlv_err",
+          "importance": 0.0617
+        },
+        {
+          "feature": "ra_dmpr_err_abs",
+          "importance": 0.0523
+        },
+        {
+          "feature": "oa_dmpr_err",
+          "importance": 0.0501
+        },
+        {
+          "feature": "sa_temp_err",
+          "importance": 0.0482
+        }
+      ],
+      "classification_report": {
+        "cooling_coil_bias": {
+          "precision": 0.9936673790865195,
+          "recall": 0.9956376903553299,
+          "f1-score": 0.9946515589715146,
+          "support": 12608.0
+        },
+        "cooling_coil_valve_leakage": {
+          "precision": 0.7954408082203609,
+          "recall": 0.7306472081218274,
+          "f1-score": 0.7616685270164124,
+          "support": 12608.0
+        },
+        "cooling_coil_valve_stuck": {
+          "precision": 0.9972107176062885,
+          "recall": 0.9357550761421319,
+          "f1-score": 0.9655059535987561,
+          "support": 12608.0
+        },
+        "damper_stuck": {
+          "precision": 1.0,
+          "recall": 0.809640522875817,
+          "f1-score": 0.8948081264108352,
+          "support": 11016.0
+        },
+        "normal": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 3152.0
+        },
+        "oa_temp_sensor_bias": {
+          "precision": 0.7313758796408638,
+          "recall": 0.9562182741116751,
+          "f1-score": 0.8288189192905266,
+          "support": 12608.0
+        },
+        "accuracy": 0.8930340557275542,
+        "macro avg": {
+          "precision": 0.9196157974256721,
+          "recall": 0.904649795267797,
+          "f1-score": 0.9075755142146741,
+          "support": 64600.0
+        },
+        "weighted avg": {
+          "precision": 0.9058683567129604,
+          "recall": 0.8930340557275542,
+          "f1-score": 0.8943612687626256,
+          "support": 64600.0
+        }
+      }
+    },
+    "xgboost": {
+      "artifact_path": "C:\\PREVENTIQ AI\\backend\\data\\models\\lbnl_sdahu_xgboost.joblib",
+      "accuracy": 0.9354,
+      "precision_macro": 0.9493,
+      "recall_macro": 0.9412,
+      "f1_macro": 0.9432,
+      "roc_auc_macro": 0.9941,
+      "false_alarm_rate_on_normal": 0.0,
+      "calibration_error_ece": 0.0274,
+      "confusion_matrix": [
+        [
+          12577,
+          18,
+          4,
+          2,
+          0,
+          7
+        ],
+        [
+          4,
+          11468,
+          80,
+          32,
+          0,
+          1024
+        ],
+        [
+          1,
+          697,
+          11909,
+          0,
+          0,
+          1
+        ],
+        [
+          2,
+          1523,
+          4,
+          9079,
+          0,
+          408
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          3152,
+          0
+        ],
+        [
+          36,
+          292,
+          4,
+          32,
+          0,
+          12244
+        ]
+      ],
+      "top_features": [
+        {
+          "feature": "oa_dmpr_err_abs",
+          "importance": 0.3348
+        },
+        {
+          "feature": "SA_SPSPT",
+          "importance": 0.2576
+        },
+        {
+          "feature": "vlv_err_abs",
+          "importance": 0.1152
+        },
+        {
+          "feature": "oa_dmpr_err",
+          "importance": 0.0614
+        },
+        {
+          "feature": "ra_dmpr_err_abs",
+          "importance": 0.0428
+        },
+        {
+          "feature": "CHWC_VLV",
+          "importance": 0.023
+        },
+        {
+          "feature": "SA_TEMP",
+          "importance": 0.0178
+        },
+        {
+          "feature": "CHWC_VLV_DM",
+          "importance": 0.0167
+        },
+        {
+          "feature": "SA_SP",
+          "importance": 0.0144
+        },
+        {
+          "feature": "MA_TEMP",
+          "importance": 0.0136
+        }
+      ],
+      "classification_report": {
+        "cooling_coil_bias": {
+          "precision": 0.9965927099841522,
+          "recall": 0.9975412436548223,
+          "f1-score": 0.9970667512287934,
+          "support": 12608.0
+        },
+        "cooling_coil_valve_leakage": {
+          "precision": 0.8192598942706101,
+          "recall": 0.9095812182741116,
+          "f1-score": 0.8620611892054424,
+          "support": 12608.0
+        },
+        "cooling_coil_valve_stuck": {
+          "precision": 0.9923339721689859,
+          "recall": 0.9445590101522843,
+          "f1-score": 0.9678572879840709,
+          "support": 12608.0
+        },
+        "damper_stuck": {
+          "precision": 0.9927829414980864,
+          "recall": 0.8241648511256354,
+          "f1-score": 0.9006497693566787,
+          "support": 11016.0
+        },
+        "normal": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 3152.0
+        },
+        "oa_temp_sensor_bias": {
+          "precision": 0.8947676118094124,
+          "recall": 0.9711294416243654,
+          "f1-score": 0.9313859729195193,
+          "support": 12608.0
+        },
+        "accuracy": 0.9354334365325078,
+        "macro avg": {
+          "precision": 0.9492895216218745,
+          "recall": 0.9411626274718697,
+          "f1-score": 0.9431701617824174,
+          "support": 64600.0
+        },
+        "weighted avg": {
+          "precision": 0.9407947877521147,
+          "recall": 0.9354334365325078,
+          "f1-score": 0.9358994112337536,
+          "support": 64600.0
+        }
+      }
+    }
+  },
+  "caveat": "Simulated EnergyPlus/Modelica LBNL single-duct AHU testbed data (occupied/active mode, 30-min stride). Field deployments require local sensor calibration and human verification before automated alerting.",
+  "trained_at": "2026-12-19T17:12:43.599225+00:00"
+}

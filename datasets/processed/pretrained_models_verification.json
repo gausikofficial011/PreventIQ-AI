@@ -1,0 +1,482 @@
+{
+  "verified_at": "2026-12-19T17:32:20.210500+00:00",
+  "torch_version": "2.16.0+cpu",
+  "device": "cpu",
+  "models": [
+    {
+      "repo_id": "thu-sail-lab/Time-RCD",
+      "local_dir": "C:\\PREVENTIQ AI\\backend\\data\\models\\pretrained\\Time-RCD",
+      "file_count": 40,
+      "total_mb": 990.3,
+      "max_parameters": 37056771,
+      "status": "weights_verified_and_forward_pass_ok",
+      "weight_checks": [
+        {
+          "file": "model.safetensors",
+          "format": "safetensors",
+          "size_mb": 141.37,
+          "tensor_count": 111,
+          "total_parameters": 37056643,
+          "dtypes": [
+            "torch.float32"
+          ],
+          "nan_tensors": 0,
+          "sample_tensors": [
+            {
+              "name": "anomaly_head.0.bias",
+              "shape": [
+                128
+              ],
+              "dtype": "torch.float32"
+            },
+            {
+              "name": "anomaly_head.0.weight",
+              "shape": [
+                128,
+                256
+              ],
+              "dtype": "torch.float32"
+            },
+            {
+              "name": "anomaly_head.3.bias",
+              "shape": [
+                2
+              ],
+              "dtype": "torch.float32"
+            },
+            {
+              "name": "anomaly_head.3.weight",
+              "shape": [
+                2,
+                128
+              ],
+              "dtype": "torch.float32"
+            },
+            {
+              "name": "reconstruction_head.0.bias",
+              "shape": [
+                1024
+              ],
+              "dtype": "torch.float32"
+            }
+          ],
+          "integrity_ok": true
+        },
+        {
+          "file": "pretrain_checkpoint_best_multi.pth",
+          "format": "pytorch_pth",
+          "size_mb": 424.23,
+          "tensor_count": 119,
+          "total_parameters": 37056771,
+          "dtypes": [
+            "torch.float32"
+          ],
+          "nan_tensors": 0,
+          "sample_tensors": [
+            {
+              "name": "ts_encoder.embedding_layer.weight",
+              "shape": [
+                512,
+                16
+              ],
+              "dtype": "torch.float32"
+            },
+            {
+              "name": "ts_encoder.embedding_layer.bias",
+              "shape": [
+                512
+              ],
+              "dtype": "torch.float32"
+            },
+            {
+              "name": "ts_encoder.rope_embedder.inv_freq",
+              "shape": [
+                256
+              ],
+              "dtype": "torch.float32"
+            },
+            {
+              "name": "ts_encoder.transformer_encoder.layers.0.self_attn.q_proj.weight",
+              "shape": [
+                512,
+                512
+              ],
+              "dtype": "torch.float32"
+            },
+            {
+              "name": "ts_encoder.transformer_encoder.layers.0.self_attn.k_proj.weight",
+              "shape": [
+                512,
+                512
+              ],
+              "dtype": "torch.float32"
+            }
+          ],
+          "integrity_ok": true
+        },
+        {
+          "file": "pretrain_checkpoint_best_uni.pth",
+          "format": "pytorch_pth",
+          "size_mb": 424.22,
+          "tensor_count": 111,
+          "total_parameters": 37056643,
+          "dtypes": [
+            "torch.float32"
+          ],
+          "nan_tensors": 0,
+          "sample_tensors": [
+            {
+              "name": "ts_encoder.embedding_layer.weight",
+              "shape": [
+                512,
+                16
+              ],
+              "dtype": "torch.float32"
+            },
+            {
+              "name": "ts_encoder.embedding_layer.bias",
+              "shape": [
+                512
+              ],
+              "dtype": "torch.float32"
+            },
+            {
+              "name": "ts_encoder.rope_embedder.inv_freq",
+              "shape": [
+                256
+              ],
+              "dtype": "torch.float32"
+            },
+            {
+              "name": "ts_encoder.transformer_encoder.layers.0.self_attn.q_proj.weight",
+              "shape": [
+                512,
+                512
+              ],
+              "dtype": "torch.float32"
+            },
+            {
+              "name": "ts_encoder.transformer_encoder.layers.0.self_attn.k_proj.weight",
+              "shape": [
+                512,
+                512
+              ],
+              "dtype": "torch.float32"
+            }
+          ],
+          "integrity_ok": true
+        }
+      ],
+      "forward_pass": {
+        "forward_pass_executed": true,
+        "runtime": "PyTorch CPU (time_rcd.TimeRCDDetector)",
+        "latency_ms": 1288.5,
+        "input_shape": [
+          128,
+          4
+        ],
+        "output_shape": [
+          128
+        ],
+        "mean_score": 0.015,
+        "max_score": 0.0214
+      }
+    },
+    {
+      "repo_id": "nvidia/Kumo-Anomaly",
+      "local_dir": "C:\\PREVENTIQ AI\\backend\\data\\models\\pretrained\\Kumo-Anomaly",
+      "file_count": 8,
+      "total_mb": 30.3,
+      "max_parameters": 2439169,
+      "status": "weights_verified_on_disk",
+      "weight_checks": [
+        {
+          "file": "final_model.pth",
+          "format": "pytorch_pth",
+          "size_mb": 28.23,
+          "tensor_count": 260,
+          "total_parameters": 2439169,
+          "dtypes": [
+            "torch.float32"
+          ],
+          "nan_tensors": 0,
+          "sample_tensors": [
+            {
+              "name": "embed_layer.weight",
+              "shape": [
+                40,
+                64
+              ],
+              "dtype": "torch.float32"
+            },
+            {
+              "name": "embed_norm.weight",
+              "shape": [
+                64
+              ],
+              "dtype": "torch.float32"
+            },
+            {
+              "name": "embed_norm.bias",
+              "shape": [
+                64
+              ],
+              "dtype": "torch.float32"
+            },
+            {
+              "name": "time_embed_norm.weight",
+              "shape": [
+                256
+              ],
+              "dtype": "torch.float32"
+            },
+            {
+              "name": "time_embed_norm.bias",
+              "shape": [
+                256
+              ],
+              "dtype": "torch.float32"
+            }
+          ],
+          "integrity_ok": true
+        }
+      ],
+      "forward_pass": {
+        "forward_pass_executed": false,
+        "reason": "Diffusion checkpoint designed for NVIDIA A100/H100 (CUDA); upstream architecture code not bundled in HF repo."
+      }
+    },
+    {
+      "repo_id": "AutonLab/MOMENT-1-large",
+      "local_dir": "C:\\PREVENTIQ AI\\backend\\data\\models\\pretrained\\MOMENT-1-large",
+      "file_count": 4,
+      "total_mb": 1321.33,
+      "max_parameters": 346368520,
+      "status": "weights_verified_on_disk",
+      "weight_checks": [
+        {
+          "file": "model.safetensors",
+          "format": "safetensors",
+          "size_mb": 1321.32,
+          "tensor_count": 224,
+          "total_parameters": 346368520,
+          "dtypes": [
+            "torch.float32"
+          ],
+          "nan_tensors": 0,
+          "sample_tensors": [
+            {
+              "name": "encoder.block.0.layer.0.SelfAttention.k.weight",
+              "shape": [
+                1024,
+                1024
+              ],
+              "dtype": "torch.float32"
+            },
+            {
+              "name": "encoder.block.0.layer.0.SelfAttention.o.weight",
+              "shape": [
+                1024,
+                1024
+              ],
+              "dtype": "torch.float32"
+            },
+            {
+              "name": "encoder.block.0.layer.0.SelfAttention.q.weight",
+              "shape": [
+                1024,
+                1024
+              ],
+              "dtype": "torch.float32"
+            },
+            {
+              "name": "encoder.block.0.layer.0.SelfAttention.relative_attention_bias.weight",
+              "shape": [
+                32,
+                16
+              ],
+              "dtype": "torch.float32"
+            },
+            {
+              "name": "encoder.block.0.layer.0.SelfAttention.v.weight",
+              "shape": [
+                1024,
+                1024
+              ],
+              "dtype": "torch.float32"
+            }
+          ],
+          "integrity_ok": true
+        }
+      ],
+      "forward_pass": {
+        "forward_pass_executed": false,
+        "reason": "MOMENT-1-large safetensors verified cleanly (346.4M params); full forward pass requires optional `momentfm` package."
+      }
+    },
+    {
+      "repo_id": "ibm-granite/granite-timeseries-ttm-r2",
+      "local_dir": "C:\\PREVENTIQ AI\\backend\\data\\models\\pretrained\\granite-timeseries-ttm-r2",
+      "file_count": 8,
+      "total_mb": 3.64,
+      "max_parameters": 805280,
+      "status": "weights_verified_and_forward_pass_ok",
+      "weight_checks": [
+        {
+          "file": "model.safetensors",
+          "format": "safetensors",
+          "size_mb": 3.09,
+          "tensor_count": 134,
+          "total_parameters": 805280,
+          "dtypes": [
+            "torch.float32"
+          ],
+          "nan_tensors": 0,
+          "sample_tensors": [
+            {
+              "name": "backbone.encoder.mlp_mixer_encoder.mixers.0.mixer_layers.0.feature_mixer.gating_block.attn_layer.bias",
+              "shape": [
+                48
+              ],
+              "dtype": "torch.float32"
+            },
+            {
+              "name": "backbone.encoder.mlp_mixer_encoder.mixers.0.mixer_layers.0.feature_mixer.gating_block.attn_layer.weight",
+              "shape": [
+                48,
+                48
+              ],
+              "dtype": "torch.float32"
+            },
+            {
+              "name": "backbone.encoder.mlp_mixer_encoder.mixers.0.mixer_layers.0.feature_mixer.mlp.fc1.bias",
+              "shape": [
+                96
+              ],
+              "dtype": "torch.float32"
+            },
+            {
+              "name": "backbone.encoder.mlp_mixer_encoder.mixers.0.mixer_layers.0.feature_mixer.mlp.fc1.weight",
+              "shape": [
+                96,
+                48
+              ],
+              "dtype": "torch.float32"
+            },
+            {
+              "name": "backbone.encoder.mlp_mixer_encoder.mixers.0.mixer_layers.0.feature_mixer.mlp.fc2.bias",
+              "shape": [
+                48
+              ],
+              "dtype": "torch.float32"
+            }
+          ],
+          "integrity_ok": true
+        }
+      ],
+      "forward_pass": {
+        "forward_pass_executed": true,
+        "runtime": "granite-tsfm + PyTorch CPU (TinyTimeMixerForPrediction)",
+        "latency_ms": 21.9,
+        "input_shape": [
+          1,
+          512,
+          1
+        ],
+        "output_shape": [
+          1,
+          48,
+          1
+        ]
+      }
+    },
+    {
+      "repo_id": "NX-AI/TiRex-2",
+      "local_dir": "C:\\PREVENTIQ AI\\backend\\data\\models\\pretrained\\TiRex-2",
+      "file_count": 8,
+      "total_mb": 314.83,
+      "max_parameters": 82501744,
+      "status": "weights_verified_on_disk",
+      "weight_checks": [
+        {
+          "file": "model.safetensors",
+          "format": "safetensors",
+          "size_mb": 314.75,
+          "tensor_count": 283,
+          "total_parameters": 82501744,
+          "dtypes": [
+            "torch.float32"
+          ],
+          "nan_tensors": 0,
+          "sample_tensors": [
+            {
+              "name": "input_patch_embedding.hidden_layer.bias",
+              "shape": [
+                2048
+              ],
+              "dtype": "torch.float32"
+            },
+            {
+              "name": "input_patch_embedding.hidden_layer.weight",
+              "shape": [
+                2048,
+                64
+              ],
+              "dtype": "torch.float32"
+            },
+            {
+              "name": "input_patch_embedding.output_layer.bias",
+              "shape": [
+                512
+              ],
+              "dtype": "torch.float32"
+            },
+            {
+              "name": "input_patch_embedding.output_layer.weight",
+              "shape": [
+                512,
+                2048
+              ],
+              "dtype": "torch.float32"
+            },
+            {
+              "name": "input_patch_embedding.residual_layer.bias",
+              "shape": [
+                512
+              ],
+              "dtype": "torch.float32"
+            }
+          ],
+          "integrity_ok": true
+        }
+      ],
+      "forward_pass": {
+        "forward_pass_executed": false,
+        "reason": "Checkpoint config specifies `flashrnn-cuda` backend; safetensors verified intact on disk (82.5M params)."
+      }
+    },
+    {
+      "repo_id": "ondrejspilka/anomalyBert",
+      "local_dir": "C:\\PREVENTIQ AI\\backend\\data\\models\\pretrained\\anomalyBert",
+      "file_count": 5,
+      "total_mb": 0.31,
+      "max_parameters": 0,
+      "status": "upstream_incomplete_missing_onnx_data",
+      "weight_checks": [
+        {
+          "file": "model.onnx",
+          "format": "onnx",
+          "size_mb": 0.132,
+          "total_parameters": 0,
+          "integrity_ok": true,
+          "note": "ONNX model downloaded & intact; install `onnxruntime` to execute ONNX graph inference."
+        }
+      ],
+      "forward_pass": {
+        "forward_pass_executed": false,
+        "upstream_defect": true,
+        "reason": "Upstream Hugging Face repo omits external weight file `model.onnx.data` referenced by `model.onnx` (verified missing on HF Hub)."
+      }
+    }
+  ]
+}

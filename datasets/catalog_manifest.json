@@ -1,0 +1,634 @@
+{
+  "generated_at": "2026-12-19T17:25:03.957862+00:00",
+  "datasets": [
+    {
+      "repo_id": "GeMri98/hvac-fdd-bench",
+      "source": "Hugging Face HVAC-FDD-Bench v1",
+      "url": "https://huggingface.co/datasets/GeMri98/hvac-fdd-bench",
+      "license": "cc-by-4.0",
+      "status": "downloaded",
+      "purpose": "Labeled EnergyPlus 24.2 5-zone VAV office HVAC FDD benchmark (1,072 train / 672 unseen test days)",
+      "caveat": "Simulated benchmark \u2014 trained RF (89.51% macro-F1) & XGBoost (88.09% macro-F1) excluding calendar IDs.",
+      "file_count": 39,
+      "total_mb": 1.49,
+      "downloaded_files": [
+        {
+          "filename": "data\\test_inputs.parquet",
+          "bytes": 484502
+        },
+        {
+          "filename": "data\\test_labels.parquet",
+          "bytes": 8161
+        },
+        {
+          "filename": "data\\train.parquet",
+          "bytes": 759496
+        },
+        {
+          "filename": "LEADERBOARD.md",
+          "bytes": 2715
+        },
+        {
+          "filename": "README.md",
+          "bytes": 6011
+        },
+        {
+          "filename": "results\\leaderboard.json",
+          "bytes": 23623
+        },
+        {
+          "filename": "submissions\\baseline_gradient_boosting__log___residuals.csv",
+          "bytes": 17608
+        },
+        {
+          "filename": "submissions\\baseline_gradient_boosting__log___residuals.json",
+          "bytes": 158
+        },
+        {
+          "filename": "submissions\\baseline_gradient_boosting__raw_log_only.csv",
+          "bytes": 17367
+        },
+        {
+          "filename": "submissions\\baseline_gradient_boosting__raw_log_only.json",
+          "bytes": 143
+        },
+        {
+          "filename": "submissions\\baseline_gradient_boosting__residuals.csv",
+          "bytes": 17400
+        },
+        {
+          "filename": "submissions\\baseline_gradient_boosting__residuals.json",
+          "bytes": 146
+        },
+        {
+          "filename": "submissions\\baseline_gradient_boosting__residuals___healthy_threshold__x12__cv_ch.csv",
+          "bytes": 17022
+        },
+        {
+          "filename": "submissions\\baseline_gradient_boosting__residuals___healthy_threshold__x12__cv_ch.json",
+          "bytes": 183
+        },
+        {
+          "filename": "submissions\\baseline_k_nearest_neighbours__k_7.csv",
+          "bytes": 17476
+        },
+        {
+          "filename": "submissions\\baseline_k_nearest_neighbours__k_7.json",
+          "bytes": 144
+        },
+        {
+          "filename": "submissions\\baseline_logistic_regression.csv",
+          "bytes": 17797
+        },
+        {
+          "filename": "submissions\\baseline_logistic_regression.json",
+          "bytes": 137
+        },
+        {
+          "filename": "submissions\\baseline_majority_class.csv",
+          "bytes": 11442
+        },
+        {
+          "filename": "submissions\\baseline_majority_class.json",
+          "bytes": 132
+        },
+        {
+          "filename": "submissions\\baseline_mlp__64_64.csv",
+          "bytes": 17764
+        },
+        {
+          "filename": "submissions\\baseline_mlp__64_64.json",
+          "bytes": 129
+        },
+        {
+          "filename": "submissions\\baseline_random_forest.csv",
+          "bytes": 16979
+        },
+        {
+          "filename": "submissions\\baseline_random_forest.json",
+          "bytes": 131
+        },
+        {
+          "filename": "submissions\\minimind_64M_a.csv",
+          "bytes": 17886
+        },
+        {
+          "filename": "submissions\\minimind_64M_a.json",
+          "bytes": 202
+        },
+        {
+          "filename": "submissions\\minimind_64M_b1.csv",
+          "bytes": 17855
+        },
+        {
+          "filename": "submissions\\minimind_64M_b1.json",
+          "bytes": 207
+        },
+        {
+          "filename": "submissions\\minimind_64M_b2.csv",
+          "bytes": 18789
+        },
+        {
+          "filename": "submissions\\minimind_64M_b2.json",
+          "bytes": 195
+        },
+        {
+          "filename": "submissions\\qwen3b_v15_blend.csv",
+          "bytes": 16725
+        },
+        {
+          "filename": "submissions\\qwen3b_v15_blend.json",
+          "bytes": 204
+        },
+        {
+          "filename": "submissions\\qwen3b_v15_raw.csv",
+          "bytes": 11596
+        },
+        {
+          "filename": "submissions\\qwen3b_v15_raw.json",
+          "bytes": 177
+        },
+        {
+          "filename": "submissions\\qwen3b_v15_twin.csv",
+          "bytes": 14448
+        }
+      ]
+    },
+    {
+      "repo_id": "LBNL-Simulated-SD-AHU",
+      "source": "LBNL HVAC FDD Portal (Simulated SD-AHU)",
+      "url": "https://faultdetection.lbl.gov/dataset/simulated-sd-ahu/",
+      "license": "Open research / LBNL portal terms",
+      "status": "downloaded_and_extracted",
+      "purpose": "Full 579.5 MB archive + 21 annual 1-min simulated single-duct AHU fault CSVs (6 fault classes)",
+      "caveat": "Single building/TMY year simulation (active SYS_CTL>0.5, 30-min stride). Trained RF (90.76% macro-F1) & XGBoost (94.32% macro-F1) on unseen months {3,6,9,12}.",
+      "file_count": 23,
+      "total_mb": 3339.99,
+      "downloaded_files": [
+        {
+          "filename": "LBNL_FDD_Data_Sets_SDAHU.zip",
+          "bytes": 607666899
+        },
+        {
+          "filename": "portal_index.html",
+          "bytes": 59776
+        },
+        {
+          "filename": "sdahu\\LBNL_FDD_Dataset_SDAHU\\AHU_annual.csv",
+          "bytes": 140571390
+        },
+        {
+          "filename": "sdahu\\LBNL_FDD_Dataset_SDAHU\\coi_bias_-2_annual.csv",
+          "bytes": 143498174
+        },
+        {
+          "filename": "sdahu\\LBNL_FDD_Dataset_SDAHU\\coi_bias_-4_annual.csv",
+          "bytes": 143161414
+        },
+        {
+          "filename": "sdahu\\LBNL_FDD_Dataset_SDAHU\\coi_bias_2_annual.csv",
+          "bytes": 143301086
+        },
+        {
+          "filename": "sdahu\\LBNL_FDD_Dataset_SDAHU\\coi_bias_4_annual.csv",
+          "bytes": 142210919
+        },
+        {
+          "filename": "sdahu\\LBNL_FDD_Dataset_SDAHU\\coi_leakage_010_annual.csv",
+          "bytes": 139023633
+        },
+        {
+          "filename": "sdahu\\LBNL_FDD_Dataset_SDAHU\\coi_leakage_025_annual.csv",
+          "bytes": 139023633
+        },
+        {
+          "filename": "sdahu\\LBNL_FDD_Dataset_SDAHU\\coi_leakage_040_annual.csv",
+          "bytes": 139023633
+        },
+        {
+          "filename": "sdahu\\LBNL_FDD_Dataset_SDAHU\\coi_leakage_050_annual.csv",
+          "bytes": 139023633
+        },
+        {
+          "filename": "sdahu\\LBNL_FDD_Dataset_SDAHU\\coi_stuck_010_annual.csv",
+          "bytes": 133669433
+        },
+        {
+          "filename": "sdahu\\LBNL_FDD_Dataset_SDAHU\\coi_stuck_025_annual.csv",
+          "bytes": 135891846
+        },
+        {
+          "filename": "sdahu\\LBNL_FDD_Dataset_SDAHU\\coi_stuck_050_annual.csv",
+          "bytes": 136630684
+        },
+        {
+          "filename": "sdahu\\LBNL_FDD_Dataset_SDAHU\\coi_stuck_075_annual.csv",
+          "bytes": 137070680
+        },
+        {
+          "filename": "sdahu\\LBNL_FDD_Dataset_SDAHU\\damper_stuck_010_annual.csv",
+          "bytes": 141395174
+        },
+        {
+          "filename": "sdahu\\LBNL_FDD_Dataset_SDAHU\\damper_stuck_025_annual.csv",
+          "bytes": 142346112
+        },
+        {
+          "filename": "sdahu\\LBNL_FDD_Dataset_SDAHU\\damper_stuck_075_annual.csv",
+          "bytes": 142481488
+        },
+        {
+          "filename": "sdahu\\LBNL_FDD_Dataset_SDAHU\\damper_stuck_100_annual_short.csv",
+          "bytes": 82928128
+        },
+        {
+          "filename": "sdahu\\LBNL_FDD_Dataset_SDAHU\\oa_bias_-2_annual.csv",
+          "bytes": 143313007
+        },
+        {
+          "filename": "sdahu\\LBNL_FDD_Dataset_SDAHU\\oa_bias_-4_annual.csv",
+          "bytes": 143313007
+        },
+        {
+          "filename": "sdahu\\LBNL_FDD_Dataset_SDAHU\\oa_bias_2_annual.csv",
+          "bytes": 143313007
+        },
+        {
+          "filename": "sdahu\\LBNL_FDD_Dataset_SDAHU\\oa_bias_4_annual.csv",
+          "bytes": 143313007
+        }
+      ]
+    },
+    {
+      "repo_id": "buds-lab/building-data-genome-project-2",
+      "source": "Building Data Genome Project 2",
+      "url": "https://github.com/buds-lab/building-data-genome-project-2",
+      "license": "MIT",
+      "status": "downloaded",
+      "purpose": "Real building energy & weather baseline (metadata.csv, weather.csv, chilledwater_cleaned.csv)",
+      "caveat": "NOT labeled HVAC fault data \u2014 use strictly for energy/weather baselining & anomaly stress tests.",
+      "file_count": 11,
+      "total_mb": 364.98,
+      "downloaded_files": [
+        {
+          "filename": "chilledwater_cleaned.csv",
+          "bytes": 77005463
+        },
+        {
+          "filename": "electricity_cleaned.csv",
+          "bytes": 174977911
+        },
+        {
+          "filename": "gas_cleaned.csv",
+          "bytes": 22002654
+        },
+        {
+          "filename": "hotwater_cleaned.csv",
+          "bytes": 24362948
+        },
+        {
+          "filename": "irrigation_cleaned.csv",
+          "bytes": 3072060
+        },
+        {
+          "filename": "metadata.csv",
+          "bytes": 272024
+        },
+        {
+          "filename": "README.md",
+          "bytes": 6359
+        },
+        {
+          "filename": "solar_cleaned.csv",
+          "bytes": 736027
+        },
+        {
+          "filename": "steam_cleaned.csv",
+          "bytes": 45422530
+        },
+        {
+          "filename": "water_cleaned.csv",
+          "bytes": 15394905
+        },
+        {
+          "filename": "weather.csv",
+          "bytes": 19457782
+        }
+      ]
+    },
+    {
+      "repo_id": "TheDatumOrg/TSB-AD",
+      "source": "TSB-AD Benchmark (GitHub sample)",
+      "url": "https://github.com/TheDatumOrg/TSB-AD",
+      "license": "Check repo license",
+      "status": "downloaded",
+      "purpose": "Time-series anomaly detection benchmark metadata & sample CSV",
+      "caveat": "Sample only; HF SKKUAutoLab/TSBOW is gated (401). Multi-domain anomaly benchmark, not exclusively HVAC.",
+      "file_count": 13,
+      "total_mb": 5.94,
+      "downloaded_files": [
+        {
+          "filename": "001_NAB_id_1_Facility_tr_1007_1st_2014.csv",
+          "bytes": 40634
+        },
+        {
+          "filename": "057_SMD_id_1_Facility_tr_4529_1st_4629.csv",
+          "bytes": 6036679
+        },
+        {
+          "filename": "File_List\\TSB-AD-M-Eva.csv",
+          "bytes": 8110
+        },
+        {
+          "filename": "File_List\\TSB-AD-M-Tuning.csv",
+          "bytes": 912
+        },
+        {
+          "filename": "File_List\\TSB-AD-M.csv",
+          "bytes": 9013
+        },
+        {
+          "filename": "File_List\\TSB-AD-U-Eva-Full.csv",
+          "bytes": 37821
+        },
+        {
+          "filename": "File_List\\TSB-AD-U-Eva.csv",
+          "bytes": 16205
+        },
+        {
+          "filename": "File_List\\TSB-AD-U-Tuning.csv",
+          "bytes": 2177
+        },
+        {
+          "filename": "File_List\\TSB-AD-U.csv",
+          "bytes": 39989
+        },
+        {
+          "filename": "README.md",
+          "bytes": 18925
+        },
+        {
+          "filename": "TSB-AD-M-Eva.csv",
+          "bytes": 8110
+        },
+        {
+          "filename": "TSB-AD-M-Tuning.csv",
+          "bytes": 912
+        },
+        {
+          "filename": "TSB-AD-M.csv",
+          "bytes": 9013
+        }
+      ]
+    },
+    {
+      "repo_id": "gabrieleformis/cmapss-dataset",
+      "source": "NASA C-MAPSS (via Hugging Face)",
+      "url": "https://huggingface.co/datasets/gabrieleformis/cmapss-dataset",
+      "license": "Check dataset card",
+      "status": "downloaded",
+      "purpose": "Complete FD001\u2013FD004 train/test/RUL files for experimental transfer-learning RUL research ONLY",
+      "caveat": "Aircraft turbofan degradation data \u2014 NEVER mixed into HVAC fault-diagnosis training.",
+      "file_count": 13,
+      "total_mb": 42.84,
+      "downloaded_files": [
+        {
+          "filename": ".gitattributes",
+          "bytes": 2504
+        },
+        {
+          "filename": "RUL_FD001.txt",
+          "bytes": 429
+        },
+        {
+          "filename": "RUL_FD002.txt",
+          "bytes": 1110
+        },
+        {
+          "filename": "RUL_FD003.txt",
+          "bytes": 428
+        },
+        {
+          "filename": "RUL_FD004.txt",
+          "bytes": 1084
+        },
+        {
+          "filename": "test_FD001.txt",
+          "bytes": 2228855
+        },
+        {
+          "filename": "test_FD002.txt",
+          "bytes": 5734587
+        },
+        {
+          "filename": "test_FD003.txt",
+          "bytes": 2826651
+        },
+        {
+          "filename": "test_FD004.txt",
+          "bytes": 6957759
+        },
+        {
+          "filename": "train_FD001.txt",
+          "bytes": 3515356
+        },
+        {
+          "filename": "train_FD002.txt",
+          "bytes": 9082480
+        },
+        {
+          "filename": "train_FD003.txt",
+          "bytes": 4213862
+        },
+        {
+          "filename": "train_FD004.txt",
+          "bytes": 10350705
+        }
+      ]
+    }
+  ],
+  "hf_models": [
+    {
+      "repo_id": "thu-sail-lab/Time-RCD",
+      "url": "https://huggingface.co/thu-sail-lab/Time-RCD",
+      "status": "verified_accessible",
+      "license": "apache-2.0",
+      "pipeline_tag": "feature-extraction",
+      "downloads": 157,
+      "tags": [
+        "transformers",
+        "safetensors",
+        "time_rcd",
+        "feature-extraction",
+        "time-series",
+        "anomaly-detection",
+        "custom_code",
+        "arxiv:2509.21190",
+        "license:apache-2.0",
+        "region:us"
+      ],
+      "sample_files": [
+        ".gitattributes",
+        ".gitignore",
+        "LICENSE",
+        "README.md",
+        "Tutorial.md",
+        "__init__.py",
+        "best_model/pretrain_checkpoint_best_multi.pth",
+        "best_model/pretrain_checkpoint_best_uni.pth",
+        "checkpoints.zip",
+        "config.json",
+        "configuration_time_rcd.py",
+        "examples/quickstart.py",
+        "model.safetensors",
+        "modeling_time_rcd.py",
+        "preprocessor_config.json"
+      ],
+      "inference_status": "adapter_interface_ready_requires_torch_gpu_or_dedicated_runtime"
+    },
+    {
+      "repo_id": "nvidia/Kumo-Anomaly",
+      "url": "https://huggingface.co/nvidia/Kumo-Anomaly",
+      "status": "verified_accessible",
+      "license": "apache-2.0",
+      "pipeline_tag": null,
+      "downloads": 0,
+      "tags": [
+        "Kumo-TS",
+        "en",
+        "arxiv:2610.12754",
+        "license:apache-2.0",
+        "region:us"
+      ],
+      "sample_files": [
+        ".gitattributes",
+        "README.md",
+        "curriculum_medium.yaml",
+        "final_model.pth",
+        "images/blog-image-1.png",
+        "images/blog-image-2.png",
+        "images/blog-image-3.png",
+        "images/blog-image-4.png"
+      ],
+      "inference_status": "adapter_interface_ready_requires_torch_gpu_or_dedicated_runtime"
+    },
+    {
+      "repo_id": "AutonLab/MOMENT-1-large",
+      "url": "https://huggingface.co/AutonLab/MOMENT-1-large",
+      "status": "verified_accessible",
+      "license": "mit",
+      "pipeline_tag": "time-series-forecasting",
+      "downloads": 46925,
+      "tags": [
+        "transformers",
+        "pytorch",
+        "safetensors",
+        "time series",
+        "forecasting",
+        "classification",
+        "anomaly detection",
+        "imputation",
+        "pretrained models",
+        "foundation models"
+      ],
+      "sample_files": [
+        ".gitattributes",
+        "README.md",
+        "config.json",
+        "model.safetensors",
+        "pytorch_model.bin"
+      ],
+      "inference_status": "adapter_interface_ready_requires_torch_gpu_or_dedicated_runtime"
+    },
+    {
+      "repo_id": "ibm-granite/granite-timeseries-ttm-r2",
+      "url": "https://huggingface.co/ibm-granite/granite-timeseries-ttm-r2",
+      "status": "verified_accessible",
+      "license": "apache-2.0",
+      "pipeline_tag": "time-series-forecasting",
+      "downloads": 84360,
+      "tags": [
+        "granite-tsfm",
+        "safetensors",
+        "tinytimemixer",
+        "time series",
+        "forecasting",
+        "pretrained models",
+        "foundation models",
+        "time series foundation models",
+        "time-series",
+        "time-series-forecasting"
+      ],
+      "sample_files": [
+        ".gitattributes",
+        "README.md",
+        "benchmarks.webp",
+        "config.json",
+        "generation_config.json",
+        "model.safetensors",
+        "training_args.bin",
+        "ttm_image.webp"
+      ],
+      "inference_status": "adapter_interface_ready_requires_torch_gpu_or_dedicated_runtime"
+    },
+    {
+      "repo_id": "NX-AI/TiRex-2",
+      "url": "https://huggingface.co/NX-AI/TiRex-2",
+      "status": "verified_accessible",
+      "license": "apache-2.0",
+      "pipeline_tag": "time-series-forecasting",
+      "downloads": 2235,
+      "tags": [
+        "tirex-2",
+        "onnx",
+        "safetensors",
+        "time-series-forecasting",
+        "dataset:autogluon/chronos_datasets",
+        "dataset:Salesforce/lotsa_data",
+        "arxiv:2607.01204",
+        "license:apache-2.0",
+        "region:us"
+      ],
+      "sample_files": [
+        ".gitattributes",
+        "LICENSE",
+        "NOTICE",
+        "README.md",
+        "config.json",
+        "model-config.yaml",
+        "model.ckpt",
+        "model.onnx",
+        "model.safetensors",
+        "tirex.svg"
+      ],
+      "inference_status": "adapter_interface_ready_requires_torch_gpu_or_dedicated_runtime"
+    },
+    {
+      "repo_id": "ondrejspilka/anomalyBert",
+      "url": "https://huggingface.co/ondrejspilka/anomalyBert",
+      "status": "verified_accessible",
+      "license": "mit",
+      "pipeline_tag": "time-series-forecasting",
+      "downloads": 0,
+      "tags": [
+        "onnxruntime",
+        "onnx",
+        "anomaly-detection",
+        "timeseries",
+        "transformer",
+        "time-series-forecasting",
+        "license:mit",
+        "region:us"
+      ],
+      "sample_files": [
+        ".gitattributes",
+        "2026-02-19-22-35-18.png",
+        "README.md",
+        "model.onnx",
+        "model.onnx.json"
+      ],
+      "inference_status": "adapter_interface_ready_requires_torch_gpu_or_dedicated_runtime"
+    }
+  ],
+  "total_disk_mb": 3755.24
+}

@@ -1,0 +1,46 @@
+# Environments & secrets
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+*.egg-info/
+
+# Local DB & runtime artifacts
+backend/data/*.db
+backend/data/*.db-journal
+backend/data/*.db-wal
+backend/data/*.db-shm
+backend/data/.local_jwt_secret
+backend/data/uploads/*
+backend/data/reports/*
+!backend/data/uploads/.gitkeep
+!backend/data/reports/.gitkeep
+frontend/tsconfig.tsbuildinfo
+
+# Large external datasets & pretrained model weights (exceed GitHub 100 MB limit;
+# provenance tracked in datasets/catalog_manifest.json & pretrained_models_manifest.json)
+datasets/raw/
+backend/data/models/pretrained/
+backend/data/models/random_forest_cand-*.joblib
+tests/test_preventiq.db*
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+npm-debug.log*
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
